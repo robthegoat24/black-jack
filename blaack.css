@@ -1,0 +1,39 @@
+body{
+    background-color: green;
+    background-image: url(/images/green-casino-poker-table-texture-game-background-free-vector-3394994381.jpg);
+    background-size: cover;
+}
+
+
+.waffle {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    flex-direction: column;
+    padding-bottom: 50px;
+    font-weight: bold;
+}
+
+
+h1 {
+    color: goldenrod;
+}
+
+#message-el {
+    font-family: italic;
+}
+
+button {
+    width: 150px;
+    background: goldenrod;
+    color: rgb(2, 70, 19);
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: bolder;
+    margin-bottom: 4px;
+}
+
+#button:hover {
+    background-color: darkgoldenrod;
+}
